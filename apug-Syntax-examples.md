@@ -113,3 +113,18 @@ p=user
 <h2>Current job user</h2>
 <p>LIAM</p>
 ```
+
+```
+title Test page
+h2 Current job user
+p
+  |You are user&nbsp;
+  |=user
+  |.
+```
+
+```
+<title>Test page</title>
+<h2>Current job user</h2>
+<p>You are user&nbsp;LIAM.</p>
+```
