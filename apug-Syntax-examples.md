@@ -128,3 +128,29 @@ p
 <h2>Current job user</h2>
 <p>You are user&nbsp;LIAM.</p>
 ```
+
+---
+
+```
+.myclass
+  p Hello world
+```
+
+```
+<div class="myclass">
+  <p>Hello world</p>
+</div>
+```
+
+---
+
+```
+#myid
+  p Hello world
+```
+
+```
+<div id="myid">
+  <p>Hello world</p>
+</div>
+```
