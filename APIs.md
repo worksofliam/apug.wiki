@@ -17,12 +17,12 @@ APUG_AddVar ( String name : String value )
 
 ---
 
-### `APUG`
+### `APUG_Execute`
 
 Used to generate HTML from an apug source.
 
 #### Parameters
 
 ```
-APUG ( String path )
+APUG_Execute ( String path )
 ```
