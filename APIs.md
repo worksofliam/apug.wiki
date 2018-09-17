@@ -1,7 +1,7 @@
 
 ### `APUG_Init`
 
-`APUG_Init` must be called first to reset all variables and to create a variable list.
+`void APUG_Init()` must be called first to reset all variables and to create a variable list.
 
 ---
 
@@ -12,7 +12,7 @@ Used to add variables to the apug script when generated.
 #### Parameters
 
 ```
-APUG_AddVar ( String name : String value )
+void APUG_AddVar ( String name : String value )
 ```
 
 ---
@@ -24,5 +24,5 @@ Used to generate HTML from an apug source.
 #### Parameters
 
 ```
-APUG_Execute ( String path )
+Pointer APUG_Execute ( String path )
 ```
