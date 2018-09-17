@@ -192,6 +192,8 @@ p
 
 ### `each` iterator.
 
+The `each` keyword allows the pug code to iterate through a pre-defined array.
+
 ```
 APUG_AddVar('Items.0.value':'Hello world');
 APUG_AddVar('Items.1.value':'Abcd');
