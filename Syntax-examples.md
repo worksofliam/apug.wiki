@@ -168,7 +168,25 @@ if JobUser
 
 ### `include`
 
-To come soon.
+Include allows you to bring in apug source from another file. It will continue to run in the same scope (indent). The provided path is relative to the user profiles home directory.
+
+```
+.section
+  include /home/liam/ileastic/pug/include.pug
+```
+
+```
+p
+  |Hello
+  | world
+  | 123
+```
+
+```
+<div class="section">
+  <p>Hello world 123</p>
+</div>
+```
 
 ---
 
