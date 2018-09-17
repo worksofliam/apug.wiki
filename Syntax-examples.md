@@ -147,3 +147,25 @@ You can create a `div` with an `id` by starting your tag with a hash (`#`).
   <p>Hello world</p>
 </div>
 ```
+
+---
+
+### `if` conditioning
+
+You can use the `if` condition in place of a tag to determine whether a variable exists (from `APUG_AddVar`).
+
+If the variable exists, then the children code will be generated.
+
+```
+if JobUser
+  p
+    |Job user is:&nbsp;
+    |=JobUser
+    |.
+```
+
+---
+
+### `include`
+
+To come soon.
