@@ -169,3 +169,9 @@ if JobUser
 ### `include`
 
 To come soon.
+
+---
+
+### `each` iterator.
+
+To come soon.
