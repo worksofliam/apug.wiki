@@ -192,4 +192,26 @@ p
 
 ### `each` iterator.
 
-To come soon.
+```
+APUG_AddVar('Items.0.value':'Hello world');
+APUG_AddVar('Items.1.value':'Abcd');
+APUG_AddVar('Items.2.value':'This is a test');
+APUG_AddVar('Items.3.value':'Boo!!');
+```
+
+```
+ol
+    each item in Items
+        li
+           |Text:
+           |=item.value
+```
+
+```
+<ol>
+   <li>Text:Hello world</li>
+   <li>Text:Abcd</li>
+   <li>Text:This is a test</li>
+   <li>Text:Boo!!</li>
+</ol>
+```
