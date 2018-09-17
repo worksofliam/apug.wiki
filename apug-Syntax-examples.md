@@ -1,5 +1,11 @@
 Before and after examples of apug to HTML.
 
+---
+
+### Tag properties & value
+
+Tag properties are surrounded by brackets after the tag name. The tag value is provided at the end.
+
 ```
 a(href='google.com') Google
 ```
@@ -9,6 +15,10 @@ a(href='google.com') Google
 ```
 
 ---
+
+### Nested tags
+
+Nested tags are indented. You can still provide properties to all tags here.
 
 ```
 p My item list
@@ -29,6 +39,10 @@ ul
 
 ---
 
+### Comments
+
+Comments can be on any line and always start with two forward-slashes (`//`).
+
 ```
 //- will not output within markup
 p foo
@@ -40,6 +54,10 @@ p bar
 ```
 
 ---
+
+### Value continuation (pipe)
+
+It is possible to extend the value of a tag with the use of the pipe (`p`).
 
 ```
 pre
@@ -53,46 +71,9 @@ pre
 
 ---
 
-```
-table(style='width:100%')
-  tbody
-    tr
-      th Firstname
-      th Lastname
-      th Age
-    tr
-      td Jill
-      td Smith
-      td 50
-    tr
-      td Eve
-      td Jackson
-      td 94
-```
+### Variables
 
-```
-<table style="width:100%">
-   <tbody>
-      <tr>
-         <th>Firstname</th>
-         <th>Lastname</th>
-         <th>Age</th>
-      </tr>
-      <tr>
-         <td>Jill</td>
-         <td>Smith</td>
-         <td>50</td>
-      </tr>
-      <tr>
-         <td>Eve</td>
-         <td>Jackson</td>
-         <td>94</td>
-      </tr>
-   </tbody>
-</table>
-```
-
----
+Using `APUG_AddVar` within your application allows you to use variables within your apug script.
 
 ```
 Dcl-S JobUser Char(10) Inz(*USER);
@@ -101,6 +82,8 @@ APUG_Init();
 APUG_AddVar('user':%Trim(JobUser));
 Ptr = APUG('./pug/test.pug');
 ```
+
+If you'd like to reference a pre-defined variable, you use the equals sign (`=`) where you would put a value.
 
 ```
 title Test page
@@ -113,6 +96,8 @@ p=user
 <h2>Current job user</h2>
 <p>LIAM</p>
 ```
+
+You can also use the equals sign with the pipe (`|`) notation.
 
 ```
 title Test page
@@ -131,6 +116,10 @@ p
 
 ---
 
+### Quick class
+
+You can create a `div` with a `class` by starting your tag with a dot (`.`).
+
 ```
 .myclass
   p Hello world
@@ -143,6 +132,10 @@ p
 ```
 
 ---
+
+### Quick id
+
+You can create a `div` with an `id` by starting your tag with a hash (`#`).
 
 ```
 #myid
