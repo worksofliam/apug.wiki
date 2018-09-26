@@ -123,7 +123,7 @@ p
 It is also possible to use variables inline and elsewhere other than the with the equals (`=`) sign.
 
 ```
-p You are user #{user}
+p You are user #{user}.
 ```
 
 ```
