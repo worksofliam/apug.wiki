@@ -83,6 +83,8 @@ APUG_AddVar('user':%Trim(JobUser));
 Ptr = APUG('./pug/test.pug');
 ```
 
+##### Equals
+
 If you'd like to reference a pre-defined variable, you use the equals sign (`=`) where you would put a value.
 
 ```
@@ -96,6 +98,8 @@ p=user
 <h2>Current job user</h2>
 <p>LIAM</p>
 ```
+
+##### Pipe
 
 You can also use the equals sign with the pipe (`|`) notation.
 
@@ -113,6 +117,8 @@ p
 <h2>Current job user</h2>
 <p>You are user&nbsp;LIAM.</p>
 ```
+
+##### Inline
 
 It is also possible to use variables inline and elsewhere other than the with the equals (`=`) sign.
 
